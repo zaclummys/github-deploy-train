@@ -22,9 +22,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Simulate a hanging validate
-        working-directory: .
-        run: sleep 240
+      - name: Simulate a failing validate
+        run: exit 1
 
       - name: Setup node
         uses: actions/setup-node@v4
